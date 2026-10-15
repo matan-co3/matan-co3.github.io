@@ -657,6 +657,20 @@ window.PORTFOLIO = {
       ]
     },
     {
+      id: "grind-to-growth",
+      title: "From Grind to Growth",
+      category: "Content & Campaigns",
+      type: "work",
+      year: "2026",
+      thumb: "images/g2g-thumb.jpg",
+      layout: "guide",
+      about: "From Grind to Growth is Powtoon's live webinar series revealing its 2027 AI in L&D Trends Report, built from thousands of L&D conversations - 12 trends, plus live workflows across Claude, Articulate, Powtoon, and Copilot. The social campaign features a carousel of quotes from the voices shaping the future of L&D, closing with an invitation to the series.",
+      tools: ["Figma", "Midjourney", "ChatGPT"],
+      // Same structure as L&D Report - Social (last year's edition): the quotes
+      // carousel, closing on the RSVP card. More sessions may be added later.
+      guide: { groupLabel: "Quotes posts carousel", key: "g2gquotes", count: 7 }
+    },
+    {
       id: "ld-report-social",
       title: "L&D Report - Social",
       category: "Content & Campaigns",
