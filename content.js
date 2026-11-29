@@ -664,11 +664,15 @@ window.PORTFOLIO = {
       year: "2026",
       thumb: "images/g2g-thumb.jpg",
       layout: "guide",
-      about: "From Grind to Growth is Powtoon's live webinar series revealing its 2027 AI in L&D Trends Report, built from thousands of L&D conversations - 12 trends, plus live workflows across Claude, Articulate, Powtoon, and Copilot. The social campaign features a carousel of quotes from the voices shaping the future of L&D, closing with an invitation to the series.",
+      about: "From Grind to Growth is Powtoon's live webinar series revealing its 2027 AI in L&D Trends Report, built from thousands of L&D conversations - 12 trends, plus live workflows across Claude, Articulate, Powtoon, and Copilot. The social campaign opens with a carousel of quotes from the voices shaping the future of L&D, followed by a recap carousel after each of the three sessions, inviting viewers to catch the replay and join the next one.",
       tools: ["Figma", "Midjourney", "ChatGPT"],
-      // Same structure as L&D Report - Social (last year's edition): the quotes
-      // carousel, closing on the RSVP card. More sessions may be added later.
-      guide: { groupLabel: "Quotes posts carousel", key: "g2gquotes", count: 7 }
+      // Chronological: the launch quotes carousel (closing on the RSVP card),
+      // then one aftermath carousel per session, in the order of the
+      // exported PDFs (cover -> quotes -> replay/RSVP card).
+      guide: { groupLabel: "Quotes posts carousel", key: "g2gquotes", count: 7 },
+      guide2: { label: "Session 1 aftermath carousel", key: "g2gs1", count: 6 },
+      guide3: { label: "Session 2 aftermath carousel", key: "g2gs2", count: 6 },
+      guide4: { label: "Session 3 aftermath carousel", key: "g2gs3", count: 6 }
     },
     {
       id: "ld-report-social",
@@ -1630,6 +1634,20 @@ window.PORTFOLIO = {
       guide: { label: "The book", key: "goodgirlbook", count: 14, rtl: true, hideCount: true },
       guide2: { noLabel: true, video: "images/goodgirl-video.mp4" },
       guide3: { label: "Visual language", key: "goodgirlvisual", count: 1, ext: "png", subLabels: ["Color palette", "Typography"] }
+    },
+    {
+      id: "room-for-rent",
+      title: "Room for Rent",
+      category: "Motion",
+      type: "playground",
+      year: "2026",
+      thumb: "images/roomforrent-thumb.jpg",
+      layout: "guide",
+      about: "A trailer for a live-action movie based on Leah Goldberg's children's book, reimagining the story of the tall house and its tenants as a quiet, eerie fairy tale.",
+      // Seedance (video), Nano Banana (images) and ElevenLabs (voice-over)
+      // were all used inside Powtoon Studio, so they sit in its tag.
+      tools: ["ChatGPT", "Claude Code", "Claude Motion", "Figma", "Powtoon Studio (Seedance, Nano Banana, ElevenLabs)"],
+      guide: { video: "images/roomforrent-trailer.mp4", sound: true, noLabel: true }
     },
     {
       id: "crawdads-sing",
